@@ -924,7 +924,7 @@
       var catItems = items.filter(i => i.category === cat.id);
       var count = catItems.length;
       return (
-       '<details class="mood-group">'
+       '<details class="mood-group">' +
           '<summary>' +
             '<span><span class="mood-indicator"></span><span class="mood-label">' + cat.label + '</span></span>' +
             '<span class="mood-count">' + count + (count === 1 ? ' release' : ' releases') + '</span>' +
